@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="iOS Suite" parallel="tests" thread-count="1">
+    <test name="iOS Tests">
+        <parameter name="platform" value="IOS"/>
+        <parameter name="deviceName" value="iPhone 15"/>
+        <parameter name="platformVersion" value="17.0"/>
+        <parameter name="bundleId" value="com.akakce.akakce"/>
+        <parameter name="automationName" value="XCUITest"/>
+        <parameter name="appPath" value="src/test/resources/apps/akakce.app"/>
+        <classes>
+            <class name="com.akakce.mobile.runners.IOSTestRunner"/>
+        </classes>
+    </test>
+</suite>
